@@ -1,0 +1,6 @@
+{
+  "name": "Pearl's Hair & Beauty Unisex Salon",
+  "description": "High-converting premium website for Pearl's Hair & Beauty Unisex Salon, Dhanbad's leading unisex beauty and bridal salon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
